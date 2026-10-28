@@ -1,0 +1,31 @@
+{
+  "name": "@edutech/shared",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Code shared by the EduTech frontend and backend apps: API client, types, validation, session, security and UI",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./api": "./src/api/index.ts",
+    "./types": "./src/types/index.ts",
+    "./validation": "./src/validation/index.ts",
+    "./format": "./src/format/Formatter.ts",
+    "./server": "./src/server/index.ts",
+    "./security": "./src/server/security.ts",
+    "./proxy": "./src/server/proxy.ts",
+    "./ui": "./src/ui/index.ts",
+    "./styles/theme.css": "./src/styles/theme.css"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "server-only": "^0.0.1",
+    "zod": "^4.1.0"
+  },
+  "peerDependencies": {
+    "next": ">=16",
+    "react": ">=19",
+    "react-dom": ">=19"
+  }
+}
